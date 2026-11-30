@@ -1,3 +1,28 @@
+# Final CV update — 1 December 2026
+
+The entries below the separator are historical results from the previous portfolio version; their old CV checksum and employment content do not describe the current PDF.
+
+## Current content and assets
+
+- Updated positioning, profile, employment dates, full-time/part-time distinctions, SJI recruitment, Iran Hotel Online payroll responsibilities, skills and education against the final supplied CV.
+- Payroll is a distinct role within Iran Hotel Online, without separately invented dates.
+- Updated the two CV digitalization projects and their implementation at SJI. Retained the existing calendar and images at the requester’s direction.
+- Replaced `Mahshid-Kazemi-CV.pdf` with the exact uploaded bytes. SHA-256: `3c46f258cd3d04b5d33057855f161f6c6cdbaeb8748bc7e23f1739fd5201c1f2`. PDF text extraction succeeds.
+- Canonical, Open Graph and Person URLs use `https://msoul97.github.io/mk.github.io/`.
+- Stylesheets, JavaScript, fonts, original images and deployment configuration are unchanged.
+- All local HTML resource links and fragment targets pass; all fonts, vendor modules and images are served byte-for-byte. Local resource paths also resolve under `/mk.github.io/`.
+- JavaScript syntax checks and `git diff --check` pass. This static repository has no package manifest, build command or automated test suite.
+
+## Current Chromium checks
+
+- Headless Chromium via Playwright at 320, 375, 390, 430, 768, 1024, 1440 and 1920px: no horizontal overflow; portrait popover and all five screenshot dialogs open; Escape dismisses dialogs and restores opener focus.
+- Mobile menu expands and closes after navigation. Palette selection persists after reload.
+- Browser download retains `Mahshid-Kazemi-CV.pdf` and matches the supplied PDF byte-for-byte.
+- Person structured data parses with the confirmed production URL. Reduced motion skips network labels. No-JavaScript navigation and image destinations remain available.
+- No JavaScript exceptions or HTTP errors during the run. External contact account ownership and message delivery were not tested. No new axe or assistive-technology audit was run.
+
+---
+
 # Portfolio verification — 14 October 2026 (visual corrections)
 
 ## Content and assets
